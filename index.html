@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Weather Dashboard</title>
+    <link rel="stylesheet" href="style.css" />
+    <script defer src="script.js"></script>
+  </head>
+  <body>
+    <div class="app">
+      <div class="weather-card">
+        <!-- HEADER -->
+        <div class="top">
+          <span class="location" id="location">Loading...</span>
+          <span class="date" id="date">--</span>
+        </div>
+
+        <!-- MAIN CONTENT -->
+        <div class="content">
+          <!-- LEFT -->
+          <div class="left">
+            <h1 class="temp" id="temp">--<span>°C</span></h1>
+            <p class="condition" id="condition">Loading...</p>
+
+            <div class="meta">
+              <div>💨 Wind <strong id="wind">-- km/h</strong></div>
+              <div>💧 Humidity <strong id="humidity">--%</strong></div>
+            </div>
+          </div>
+
+          <!-- CENTER ICON -->
+          <div class="center">
+            <div class="weather-icon" id="weatherIcon">
+              <div class="sun"></div>
+              <div class="cloud"></div>
+              <div class="rain"></div>
+              <div class="lightning"></div>
+              <div class="snow"></div>
+            </div>
+          </div>
+
+          <!-- RIGHT PANEL -->
+          <div class="right">
+            <ul id="forecast">
+              <!-- filled by JS -->
+            </ul>
+          </div>
+        </div>
+
+        <!-- HOURLY -->
+        <div class="hourly">
+          <canvas id="tempChart"></canvas>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
